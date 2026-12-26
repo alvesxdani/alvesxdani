@@ -1,6 +1,6 @@
 # Hi, I'm Daniela! 🖖🏼
 
- - I'm front end/mobile developer.
+ - I'm Full Stack developer.
  - You can check out my portfolio [here](https://daniela-moreira.com) and my LinkedIn [here](https://linkedin.com/in/daniela-alvesm).
 
 <br>
